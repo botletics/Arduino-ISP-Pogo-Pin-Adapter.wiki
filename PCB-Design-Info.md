@@ -9,7 +9,7 @@ NOTE: If the test points are on the backside of the PCB, you need to make sure t
 
 [[https://github.com/botletics/Arduino-ICSP-Pogo-Pin-Adapter/blob/master/Media/ICSP%20Config%20Bottom.JPG]]
 
-- If you are using EAGLE you can find pre-made test points libraries from the [Sparkfun EAGLE libraries](https://github.com/sparkfun/SparkFun-Eagle-Libraries) under "SparkFun-Connectors.lbr" named "TEST-POINT".
+If you are using EAGLE you can find pre-made test points libraries from the [Sparkfun EAGLE libraries](https://github.com/sparkfun/SparkFun-Eagle-Libraries) under "SparkFun-Connectors.lbr" named "TEST-POINT".
 
 ### Chip Connections
 The SPI (MISO/MOSI/SCK/RESET) connections go to your Atmel MCU, depending on which chip you're using. Below are images of the chip pinouts based on package type, taken directly from Atmel's datasheets:
