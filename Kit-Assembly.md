@@ -1,6 +1,9 @@
 If you bought the already-assembled adapter you can skip to the next section! If you bought the kit, keep reading!
 - In the kit should be a PCB that is actually two separate PCB's. Snap them apart and trim/file the connecting link
-if needed
+if needed.
+
+[[https://github.com/botletics/Arduino-ICSP-Pogo-Pin-Adapter/blob/master/Media/Pogo%20Pin%20Adapter%20Front.png]]
+
 - Place both PCB's on a table with the text facing up.
 - Attach the two standoffs to the top of the larger PCB using two of the screws in the kit.
 - Screw the smaller board on top of the standoffs with the remaining two screws.
