@@ -12,7 +12,13 @@ NOTE: If the test points are on the backside of the PCB, you need to make sure t
 If you are using EAGLE you can find pre-made test points libraries from the [Sparkfun EAGLE libraries](https://github.com/sparkfun/SparkFun-Eagle-Libraries) under "SparkFun-Connectors.lbr" named "TEST-POINT".
 
 ### Chip Connections
-The SPI (MISO/MOSI/SCK/RESET) connections go to your Atmel MCU, depending on which chip you're using. Below are images of the chip pinouts based on package type, taken directly from Atmel's datasheets:
+The SPI (MISO/MOSI/SCK/RESET) pins vary from chip to chip, but regardless of which chip have listed below, you will need the following connections to the test points on your custom PCB:
+- MOSI -> MOSI test point on the PCB
+- MISO -> MISO test point
+- SCK -> SCK test point
+- RESET -> RESET test point, connected to Arduino pin 10 (labeled "RST" on the adapter PCB)
+
+Below are images of the chip pinouts based on package type, taken directly from Atmel's datasheets. The main thing to note here is which pins belong to SPI:
 
 [ATtiny25/45/85 Pinout (PDIP)](https://github.com/botletics/Arduino-ICSP-Pogo-Pin-Adapter/blob/master/Media/ATtiny25-45-85_Pinout_PDIP.JPG)
 
@@ -33,9 +39,3 @@ The SPI (MISO/MOSI/SCK/RESET) connections go to your Atmel MCU, depending on whi
 [ATmega44/88/168/328 Pinout (28/32MLF)](https://github.com/botletics/Arduino-ICSP-Pogo-Pin-Adapter/blob/master/Media/ATmega168-328_Pinout_28-32MLF.JPG)
 
 [ATmega640/1280/2560 Pinout (TQFP)](https://github.com/botletics/Arduino-ICSP-Pogo-Pin-Adapter/blob/master/Media/ATmega640-1280-2560_Pinout_TQFP.JPG)
-
-Regardless of which chip you have, you will need to make the following connections on the chip
-- MOSI -> MOSI test point
-- MISO -> MISO test point
-- SCK -> SCK test point
-- RESET -> RESET test point, connected to Arduino pin 10 (labeled "RST" on the adapter PCB)
