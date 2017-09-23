@@ -12,11 +12,12 @@ NOTE: If the test points are on the backside of the PCB, you need to make sure t
 If you are using EAGLE you can find pre-made test points libraries from the [Sparkfun EAGLE libraries](https://github.com/sparkfun/SparkFun-Eagle-Libraries) under "SparkFun-Connectors.lbr" named "TEST-POINT".
 
 ### Chip Connections
-The SPI (MISO/MOSI/SCK/RESET) pins vary from chip to chip, but regardless of which chip have listed below, you will need the following connections to the test points on your custom PCB:
+The SPI (MISO/MOSI/SCK) pins vary from chip to chip, but regardless of which chip have listed below, you will need the following connections to the test points on your custom PCB:
 - MOSI -> MOSI test point on the PCB
 - MISO -> MISO test point
 - SCK -> SCK test point
 - RESET -> RESET test point, connected to Arduino pin 10 (labeled "RST" on the adapter PCB)
+- VCC and GND of course
 
 Below are images of the chip pinouts based on package type, taken directly from Atmel's datasheets. The main thing to note here is which pins belong to SPI:
 
