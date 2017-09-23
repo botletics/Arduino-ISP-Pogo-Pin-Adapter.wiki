@@ -33,3 +33,9 @@ The SPI (MISO/MOSI/SCK/RESET) connections go to your Atmel MCU, depending on whi
 [ATmega44/88/168/328 Pinout (28/32MLF)](https://github.com/botletics/Arduino-ICSP-Pogo-Pin-Adapter/blob/master/Media/ATmega168-328_Pinout_28-32MLF.JPG)
 
 [ATmega640/1280/2560 Pinout (TQFP)](https://github.com/botletics/Arduino-ICSP-Pogo-Pin-Adapter/blob/master/Media/ATmega640-1280-2560_Pinout_TQFP.JPG)
+
+Regardless of which chip you have, you will need to make the following connections on the chip
+- MOSI -> MOSI test point
+- MISO -> MISO test point
+- SCK -> SCK test point
+- RESET -> RESET test point, connected to Arduino pin 10 (labeled "RST" on the adapter PCB)
