@@ -17,7 +17,7 @@ Below is a list of supported Atmel microcontrollers that can be programmed with 
 - ATtiny24/44/84
 - ATtiny2313/4313
 - ATmega48/88/168/328
-- ATmega640/1280/2560/
+- ATmega640/1280/2560
 
 Keep in mind there are many other variants, but I've listed the most common and most supported ones. Most variants
 vary in terms of flash memory. The first number indicates the flash memory size in KB. For example, ATtiny25 has 2KB
