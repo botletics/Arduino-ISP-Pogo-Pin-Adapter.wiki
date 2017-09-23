@@ -40,3 +40,9 @@ Below are images of the chip pinouts based on package type, taken directly from 
 [ATmega44/88/168/328 Pinout (28/32MLF)](https://github.com/botletics/Arduino-ICSP-Pogo-Pin-Adapter/blob/master/Media/ATmega168-328_Pinout_28-32MLF.JPG)
 
 [ATmega640/1280/2560 Pinout (TQFP)](https://github.com/botletics/Arduino-ICSP-Pogo-Pin-Adapter/blob/master/Media/ATmega640-1280-2560_Pinout_TQFP.JPG)
+
+### Tips, Tricks, and Precautions!
+Here are some things to watch out for:
+- If the PCB has a battery connected to it, please **remove the battery** before attempting to program the board! You definitely don't want conflicting voltages between the battery and the programming voltage.
+- Take the power consumption of the rest of the board into consideration. For example, is the same 5V to your microcontroller (MCU) chip connected to a power-hogging cellular module, many LED's, LCD display, DC motor, etc? This could potentially cause issues when you are trying to upload code to it, because that same programming power line might be trying to draw more current than the programmer can provide if, for example, the LCD display turns on or a motor starts spinning right when you power it. This is especially important if you had previously uploaded code to the MCU and now decide to upload code via the pogo pin adapter.
+- Test point placement. I generally place the test points on the backside of PCB's since this is the side that usually is nice and open. However, if you do so, remember to orient the test points properly as described above! Choosing to place the test points on the top layer might be beneficial for easy accessibility. For example, the board could be laying flat on the table while you press the pogo pins down onto it, or it could be fixed in place via mounting holes while you program.
