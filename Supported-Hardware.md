@@ -1,6 +1,4 @@
-## Supported Hardware
-
-Below is a list of supported Atmel microcontrollers:
+Below is a list of supported Atmel microcontrollers that can be programmed with Arduino IDE via SPI:
 
 - ATtiny25/45/85
 - ATtiny24/44/84
