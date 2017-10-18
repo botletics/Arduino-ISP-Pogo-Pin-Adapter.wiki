@@ -1,5 +1,5 @@
 If you bought the already-assembled adapter you can skip to the next section! If you bought the kit, keep reading!
-- In the kit should be a PCB that is actually two separate PCB's. Snap them apart and trim/file the connecting link
+- In the kit should be a PCB that is actually two separate PCB's. If not already separated, snap them apart and trim/file the connecting link
 if needed.
 
 [[https://github.com/botletics/Arduino-ISP-Pogo-Pin-Adapter/blob/master/Media/Pogo%20Pin%20Adapter%20Front.png]]
