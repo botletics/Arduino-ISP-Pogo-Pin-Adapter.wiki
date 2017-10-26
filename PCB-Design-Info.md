@@ -9,6 +9,8 @@ NOTE: If the test points are on the backside of the PCB, you need to make sure t
 
 [[https://github.com/botletics/Arduino-ICSP-Pogo-Pin-Adapter/blob/master/Media/ICSP%20Config%20Bottom.JPG]]
 
+UPDATE (10/26/17): The new EAGLE 8.4 version fixes this issue with the board flip feature!
+
 If you are using EAGLE you can find pre-made test points libraries from the [Sparkfun EAGLE libraries](https://github.com/sparkfun/SparkFun-Eagle-Libraries) under "SparkFun-Connectors.lbr" named "TEST-POINT".
 
 ### Chip Connections
