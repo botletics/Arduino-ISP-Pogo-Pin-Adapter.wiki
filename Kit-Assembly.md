@@ -7,8 +7,14 @@ if needed.
 - Place both PCB's on a table with the text facing up.
 
 [[https://github.com/botletics/Arduino-ISP-Pogo-Pin-Adapter/blob/master/Media/Adapter_PCBs_1.jpg]]
-- Attach the two standoffs to the top of the larger PCB using two of the screws in the kit.
-- Screw the smaller board on top of the standoffs with the remaining two screws.
+- Attach the two standoffs underneath the smaller PCB using two of the screws in the kit.
+
+[[https://github.com/botletics/Arduino-ISP-Pogo-Pin-Adapter/blob/master/Media/Assembled%20Small%20Board.jpg]]
+
+- Screw the larger board to the standoffs with the remaining two screws.
+
+[[https://github.com/botletics/Arduino-ISP-Pogo-Pin-Adapter/blob/master/Media/Assembled%20Standoffs.jpg]]
+
 - It's time to solder the pogo pins in place! First place a piece of tape on the bottom of the larger board. This is to keep the pogo pins at the same level.
 - Now place the six pogo pins (facing up) through the holes on the small PCB and down through the holes on the bottom PCB until they rest on the tape.
 - Keep the assembly on a flat surface and first solder the pogo pins to the **upper** PCB so that the pins don't move in place.
