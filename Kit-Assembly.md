@@ -39,8 +39,4 @@ if needed.
 
 This part plugs into the Arduino ISP header. Alternatively, you can solder a [2x3 header](https://www.sparkfun.com/products/10877) to the **bottom** of the larger PCB with the little notch in the connector facing in toward the board and use a [2x3 ribbon cable](https://www.amazon.com/Connector-Cable-SODIAL-2-54mm-12-inch/dp/B01GNVN48O/ref=sr_1_8?ie=UTF8&qid=1506182997&sr=8-8&keywords=2x3+idc+ribbon+cable) as an extension, making sure to plug the cable into the Arduino ISP header facing away from the Arduino. You can also simply use male-to-female [Dupont wires](https://www.amazon.com/Haitronic-Multicolored-Breadboard-Arduino-raspberry/dp/B01LZF1ZSZ/ref=sr_1_3?ie=UTF8&qid=1506189503&sr=8-3&keywords=dupont+wires+m+to+f) with the default configuration, making sure you connect the pins appropriately. 
 
-- Plug the 2x3 header into an Arduino Uno's ICSP header
-
-[[https://github.com/botletics/Arduino-ISP-Pogo-Pin-Adapter/blob/master/Media/Adapter%20on%20Arduino%20Uno.jpg]]
-
 - Solder a male-to-male jumper wire to the pin labeled "RST/D10" or use a male-to-female jumper wire with a male header on the adapter board instead
