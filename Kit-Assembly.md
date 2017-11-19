@@ -43,4 +43,4 @@ This part plugs into the Arduino ISP header. Alternatively, you can solder a [2x
 
 [[https://github.com/botletics/Arduino-ISP-Pogo-Pin-Adapter/blob/master/Media/Adapter%20on%20Arduino%20Uno.jpg]]
 
-- Solder a male-to-male jumper wire to the pin labeled "RST/D10" and attach this to pin 10 on the Arduino
+- Solder a male-to-male jumper wire to the pin labeled "RST/D10" or use a male-to-female jumper wire with a male header on the adapter board instead
