@@ -11,7 +11,7 @@ if needed.
 
 [[https://github.com/botletics/Arduino-ISP-Pogo-Pin-Adapter/blob/master/Media/Assembled%20Small%20Board.jpg]]
 
-- Screw the larger board to the standoffs with the remaining two screws.
+- Screw the larger board to the standoffs with the remaining two screws. NOTE: Don't over-tighten the screws or you may strip the threads in the standoffs!
 
 [[https://github.com/botletics/Arduino-ISP-Pogo-Pin-Adapter/blob/master/Media/Assembled%20Standoffs.jpg]]
 
